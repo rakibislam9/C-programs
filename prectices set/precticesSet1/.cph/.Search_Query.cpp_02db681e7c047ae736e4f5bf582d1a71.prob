@@ -1,0 +1,1 @@
+{"name":"Local: Search_Query","url":"d:\\prectices set\\precticesSet1\\Search_Query.cpp","tests":[{"id":1729399272375,"input":"5\n6 3 2 1 8\n\n4\n\n1\n5\n2\n9","output":"YES\nNO\nYES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\prectices set\\precticesSet1\\Search_Query.cpp","group":"local","local":true}
